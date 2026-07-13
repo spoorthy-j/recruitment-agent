@@ -1,0 +1,9 @@
+python-dotenv==1.0.1
+langgraph==0.2.60
+langchain==0.3.13
+langchain-openai==0.2.14
+langchain-core==0.3.28
+pydantic==2.10.4
+streamlit==1.41.1
+openai==1.58.1
+typing-extensions==4.12.2
